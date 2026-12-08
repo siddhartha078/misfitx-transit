@@ -1,0 +1,20 @@
+# --- never in the public repo (decided 7 Dec 2026) ---
+# private NTES adapter is wired in by this file
+pubspec_overrides.yaml
+# train timetable built from Neo2308/indianrailways-gtfs (no licence): release builds only
+assets/tt/trains.tsv.gz
+# signing key and its passwords
+android/key.properties
+*.jks
+*.keystore
+
+# --- build output ---
+.dart_tool/
+.flutter-plugins-dependencies
+build/
+android/.gradle/
+android/.kotlin/
+android/local.properties
+android/app/build/
+*.iml
+.idea/

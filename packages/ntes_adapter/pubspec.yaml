@@ -1,0 +1,6 @@
+name: ntes_adapter
+description: "Public stub. The real NTES adapter is private and only in the owner's release builds."
+publish_to: none
+version: 0.0.0
+environment:
+  sdk: ^3.14.2
